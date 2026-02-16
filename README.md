@@ -1,6 +1,7 @@
 # Idempotency-Middleware
 Working on one feature of banking transaction system 
 Knowledge Transfer: Idempotency Middleware & Service in BankingSystemCore
+<br></br>
 1️⃣ What is Idempotency?
 Definition: An operation is idempotent if performing it multiple times has the same effect as performing it once.
 Why it matters in banking:
