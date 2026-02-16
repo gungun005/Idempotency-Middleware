@@ -1,0 +1,11 @@
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\bin\Debug\net10.0\BankingSystemCore.Domain.deps.json
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\bin\Debug\net10.0\BankingSystemCore.Domain.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\bin\Debug\net10.0\BankingSystemCore.Domain.pdb
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.AssemblyInfoInputs.cache
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.AssemblyInfo.cs
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\refint\BankingSystemCore.Domain.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\BankingSystemCore.Domain.pdb
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Domain\obj\Debug\net10.0\ref\BankingSystemCore.Domain.dll

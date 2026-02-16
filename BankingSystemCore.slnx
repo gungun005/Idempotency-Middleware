@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BankingSystemCore.API/BankingSystemCore.API.csproj" Id="fa8241c7-654e-407d-9e6f-2e781259486d" />
+  <Project Path="BankingSystemCore.Application/BankingSystemCore.Application.csproj" Id="988e285e-cc7a-4e54-9e35-d558bf23c941" />
+  <Project Path="BankingSystemCore.Domain/BankingSystemCore.Domain.csproj" Id="5f7ec017-5de0-4ac6-be66-43240ba16b4f" />
+  <Project Path="BankingSystemCore.Infrastructure/BankingSystemCore.Infrastructure.csproj" />
+  <Project Path="BankingSystemCore.Shared/BankingSystemCore.Shared.csproj" Id="096aa538-746c-47e0-95f8-ebcc7558b3df" />
+</Solution>

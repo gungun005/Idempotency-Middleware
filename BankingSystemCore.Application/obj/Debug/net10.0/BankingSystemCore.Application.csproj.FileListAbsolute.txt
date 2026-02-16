@@ -1,0 +1,15 @@
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\bin\Debug\net10.0\BankingSystemCore.Application.deps.json
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\bin\Debug\net10.0\BankingSystemCore.Application.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\bin\Debug\net10.0\BankingSystemCore.Application.pdb
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\bin\Debug\net10.0\BankingSystemCore.Domain.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\bin\Debug\net10.0\BankingSystemCore.Domain.pdb
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.csproj.AssemblyReference.cache
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.AssemblyInfoInputs.cache
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.AssemblyInfo.cs
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.csproj.CoreCompileInputs.cache
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingS.4C4B0B4D.Up2Date
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\refint\BankingSystemCore.Application.dll
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\BankingSystemCore.Application.pdb
+C:\Users\GungunS\source\repos\BankingSystem\bankingsystem\BankingSystemCore\BankingSystemCore.Application\obj\Debug\net10.0\ref\BankingSystemCore.Application.dll
